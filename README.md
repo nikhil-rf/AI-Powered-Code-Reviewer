@@ -1,6 +1,6 @@
 # AI-Powered Code Reviewer 🚀
 
-An intelligent code review assistant that leverages Google's Gemini AI to provide comprehensive code analysis and suggestions.
+An intelligent code review assistant that leverages AI to provide comprehensive code analysis and suggestions.
 
 ## Features ✨
 
